@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+/* src/styles.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%; /* Força a altura exata da tela */
+  overflow: hidden; /* BLOQUEIA O SCROLL BAR */
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  /* Gradiente fixo no fundo */
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
